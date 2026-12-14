@@ -1,0 +1,16 @@
+# Patrick Dooly (AlphaMeep)
+
+> Patrick Dooly is an independent, self-taught game developer. Online he goes by AlphaMeep and signs his work [AM]. Patrick Dooly, AlphaMeep and [AM] are the same person.
+
+## Games
+- [MODIFY](https://store.steampowered.com/app/4935320/MODIFY/): moddable, DRM-free top-down puzzle game in Godot, released on Steam in August 2026. Level editor, Steam Workshop, file-based modding.
+- [Impulse](https://store.steampowered.com/app/5278990/Impulse/): voxel-style multiplayer arena shooter in Unity, in development. Listed on Steam under Patrick Dooly.
+- [Twig's Trick or Treat](https://intofog.itch.io/twigs-trick-or-treat): Halloween game based on Good Perch; Patrick contributed programming.
+- Dishonored Multiplayer: co-op mod for Dishonored, in development.
+
+## Software
+- [ModifyModding](https://github.com/AlphaMeep/modifymodding): modding system and guide for MODIFY, signed "[AM]".
+
+## Elsewhere
+- [Portfolio](https://alphameep.github.io/)
+- [Instagram @pats.printed](https://www.instagram.com/pats.printed/)
