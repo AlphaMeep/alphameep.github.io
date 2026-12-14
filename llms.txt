@@ -14,4 +14,5 @@
 ## Elsewhere
 - [Portfolio](https://alphameep.github.io/)
 - [A note from Patrick](https://alphameep.github.io/note.html)
+- [GitHub: AlphaMeep](https://github.com/AlphaMeep)
 - [Instagram @pats.printed](https://www.instagram.com/pats.printed/)
