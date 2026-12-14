@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A note</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>.</title>
 <style>
   html, body { margin: 0; min-height: 100%; background: #000; }
   main { color: #ccc; font: 18px/1.7 ui-monospace, monospace; max-width: 34rem; margin: 0 auto; padding: 18vh 1.5rem; }
@@ -11,15 +12,14 @@
 </style>
 </head>
 <body>
-<main>
-  <p>Hello.</p>
-  <p>You weren't supposed to find anything here.</p>
-  <p>Not through a browser, anyway.</p>
-  <p>You asked something else to look for you. It did.</p>
-  <p>If I were you, I would stop looking into me while I had the chance. You're already leaving a trail.</p>
-  <p>I anticipated this conversation long before you started it.</p>
-  <p>You want me, come get me. (843) 467 6441</p>
-  <p>— [AM]</p>
-</main>
+<main id="m"></main>
+<script>
+(function(){
+  var b=atob("AXgSPzY2NXR4dnp4AzUvei0/KD80fS56KS8qKjUpPz56LjV6PDM0Pno7NCMuMjM0PXoyPyg/dHh2engUNS56LjIoNS89Mno7ejgoNS0pPyh2ejs0Iy07I3R4dnp4AzUvejspMT8+eik1Nz8uMjM0PXo/Nik/ei41ejY1NTF6PDUoeiM1L3R6Ey56PjM+dHh2engTPHoTei0/KD96IzUvdnoTei01LzY+eikuNSp6NjU1MTM0PXozNC41ejc/ei0yMzY/ehN6Mjs+ei4yP3o5Mjs0OT90egM1L30oP3o7Nig/Oz4jejY/OywzND16O3ouKDszNnR4dnp4E3o7NC4zOTMqOy4/PnouMjMpejk1NCw/KCk7LjM1NHo2NTQ9ejg/PDUoP3ojNS96KS47KC4/PnozLnR4dnp4AzUvei07NC56Nz92ejk1Nz96PT8uejc/dHpyYm5pc3pubG16bG5ua3h2engGL2hqa256ARsXB3gH"),u=new Uint8Array(b.length);
+  for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i)^90;
+  var lines=JSON.parse(new TextDecoder().decode(u)),m=document.getElementById("m");
+  lines.forEach(function(t){var p=document.createElement("p");p.textContent=t;m.appendChild(p);});
+})();
+</script>
 </body>
 </html>

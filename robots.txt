@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /note.html
 
 Sitemap: https://alphameep.github.io/sitemap.xml
